@@ -11,6 +11,7 @@ Labs and homework from the MLOps course at AGH University of Krakow.
 | [05 · Experiment tracking](lab05/) | Tracking versions of the Ames Housing dataset with DVC and [comparing scikit-learn and PyTorch runs](lab05/LAB_INSTRUCTION_2_MLFLOW.ipynb) in MLflow. |
 | [06 · Data and model testing](lab06/) | Detecting label issues with CleanLab, evaluating [zero-shot intent classification on Banking77](lab06/lab06-homework.ipynb), testing robustness with LangTest and explaining predictions with Captum. |
 | [07 · Inference optimization](lab07/) | [Profiling PyTorch inference](lab07/LAB_INSTRUCTION.ipynb), comparing ONNX Runtime quantization strategies and measuring how KV caching affects text generation speed. |
+| [08 · Model monitoring](lab08/) | [Monitoring a news classifier](lab08/LAB_INSTRUCTION.ipynb) with Evidently, comparing estimated and observed accuracy and detecting drift with delayed labels using ADWIN. |
 | [10 · Infrastructure](lab10/) | Managing S3 buckets with Terraform, configuring cross-region replication and extracting a [reusable bucket module](lab10/multi_region_s3_modules/modules/s3_bucket/). |
 
 ## Running the labs
