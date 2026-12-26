@@ -230,7 +230,7 @@ lab02/data/*
 /lab01/homework/models/sentence_transformer.model/
 
 # Lab 02 homework data, downloaded and generated in the notebook
-lab02-homework/data/
+/lab02/homework/data/
 
 # Local configuration
 .env.*

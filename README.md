@@ -5,7 +5,7 @@ Labs and homework from the MLOps course at AGH University of Krakow.
 | Lab | What I worked on |
 |---|---|
 | [01 · Model serving](lab01/) | Serving an Iris classifier and a [sentiment model](lab01/homework/) with FastAPI, validating requests and testing both APIs. |
-| [02 · Railway data](lab02/) | [Querying Dutch train services](lab02-homework/homework.ipynb) with PostgreSQL and DuckDB to compare delays, cancellations and station connections. |
+| [02 · Railway data](lab02/) | [Querying Dutch train services](lab02/homework/homework.ipynb) with PostgreSQL and DuckDB to compare delays, cancellations and station connections. |
 | [03 · Data processing](lab03/) | Cleaning NYC taxi records and building [daily demand features](lab03/lab03_homework.ipynb) with Polars and lazy execution. |
 | [04 · Vector databases](lab04/) | Building a [text-to-image search engine](lab04/lab04-homework.ipynb) with CLIP and pgvector, and experimenting with document retrieval using Milvus and Gemini. |
 | [05 · Experiment tracking](lab05/) | Tracking versions of the Ames Housing dataset with DVC and [comparing scikit-learn and PyTorch runs](lab05/LAB_INSTRUCTION_2_MLFLOW.ipynb) in MLflow. |
@@ -19,3 +19,5 @@ Each Python lab has its own `pyproject.toml` and `uv.lock`. Run `uv sync --froze
 The sentiment API has its own environment in `lab01/homework/`. Run `uv sync --frozen` there and place the matching sentence encoder in `lab01/homework/models/sentence_transformer.model/`. The repository includes the classifier but omits the encoder.
 
 Both Lab 01 APIs use port 8000 by default. Run them one at a time. To start the sentiment API with Docker Compose, run `docker compose -p lab01-homework up` from `lab01/homework/`.
+
+For Lab 02 homework, run `uv sync --frozen` and `docker compose -p lab02-homework up --detach` from `lab02/homework/`. Stop the lab database first to free port 5432. The notebook's opening note describes the original setup. Its cleanup commands delete local data and are unnecessary for switching between the two projects.
