@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .git/
 .pytest_cache/
+config/.env*
+.env*
+secrets.yaml
+.sops.yaml

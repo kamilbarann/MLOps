@@ -37,4 +37,4 @@ if __name__ == "__main__":
 
     print("APP_NAME: ", settings.APP_NAME)
     print("ENVIRONMENT: ", settings.ENVIRONMENT)
-    print("API_KEY: ", settings.API_KEY)
+    print("API key configured:", bool(settings.API_KEY))

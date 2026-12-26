@@ -231,3 +231,28 @@ lab01-homework/models/sentence_transformer.model/
 
 # Lab 02 homework data, downloaded and generated in the notebook
 lab02-homework/data/
+
+# Local configuration
+.env.*
+!.env.example
+secrets.yaml
+
+# Local datasets and database volumes
+/lab03/data/
+/lab03/dataset.parquet
+/lab04/data/
+/lab04/milvus_db/volumes/
+/lab06/langtest_data.csv
+
+# Model exports, profiling reports and monitoring data
+/lab07/*.onnx
+/lab07/*.onnx.data
+/lab07/onnx_export_*.md
+/lab07/trace.json
+/lab08/monitoring_workspace/
+
+# Local AWS exercises and deployment artifacts
+/lab09/lab09.zip
+/lab09/screenshots/
+/lab11/model/
+/lab11/.aws-sam/

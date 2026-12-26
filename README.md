@@ -1,3 +1,16 @@
-# MLOps course repository
+# MLOps
 
-Labs and homework for the MLOps course at AGH.
+Labs and homework from the MLOps course at AGH University of Krakow.
+
+| Lab | What I worked on |
+|---|---|
+| [01 · Model serving](lab01/) | Serving an Iris classifier and a [sentiment model](lab01-homework/) with FastAPI, validating requests and testing both APIs. |
+| [02 · Railway data](lab02/) | [Querying Dutch train services](lab02-homework/homework.ipynb) with PostgreSQL and DuckDB to compare delays, cancellations and station connections. |
+| [05 · Experiment tracking](lab05/) | Tracking versions of the Ames Housing dataset with DVC and [comparing scikit-learn and PyTorch runs](lab05/LAB_INSTRUCTION_2_MLFLOW.ipynb) in MLflow. |
+| [10 · Infrastructure](lab10/) | Managing S3 buckets with Terraform, configuring cross-region replication and extracting a [reusable bucket module](lab10/multi_region_s3_modules/modules/s3_bucket/). |
+
+## Running the labs
+
+Each Python lab has its own `pyproject.toml` and `uv.lock`. Run `uv sync --frozen` from the lab directory.
+
+The sentiment API also needs the matching sentence encoder in `lab01-homework/models/sentence_transformer.model/`. The repository includes the classifier but omits the encoder.
