@@ -6,7 +6,7 @@ Labs and homework from the MLOps course at AGH University of Krakow.
 |---|---|
 | [01 · Model serving](lab01/) | Serving an Iris classifier and a [sentiment model](lab01/homework/) with FastAPI, validating requests and testing both APIs. |
 | [02 · Railway data](lab02/) | [Querying Dutch train services](lab02/homework/homework.ipynb) with PostgreSQL and DuckDB to compare delays, cancellations and station connections. |
-| [03 · Data processing](lab03/) | Cleaning NYC taxi records and building [daily demand features](lab03/lab03_homework.ipynb) with Polars and lazy execution. |
+| [03 · Data processing](lab03/) | Cleaning NYC taxi records and building [daily demand features](lab03/lab03-homework.ipynb) with Polars and lazy execution. |
 | [04 · Vector databases](lab04/) | Building a [text-to-image search engine](lab04/lab04-homework.ipynb) with CLIP and pgvector, and experimenting with document retrieval using Milvus and Gemini. |
 | [05 · Experiment tracking](lab05/) | Tracking versions of the Ames Housing dataset with DVC and [comparing scikit-learn and PyTorch runs](lab05/LAB_INSTRUCTION_2_MLFLOW.ipynb) in MLflow. |
 | [06 · Data and model testing](lab06/) | Detecting label issues with CleanLab, evaluating [zero-shot intent classification on Banking77](lab06/lab06-homework.ipynb), testing robustness with LangTest and explaining predictions with Captum. |
