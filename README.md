@@ -1,8 +1,10 @@
 # MLOps
 
-Labs and homework from the MLOps course at AGH University of Krakow.
+The labs at AGH University of Krakow cover model serving, experiment tracking, monitoring and deployment.
 
-| Lab | What I worked on |
+[Lab 11](lab11/) packages a sentiment classifier for AWS Lambda. The [manual workflow](.github/workflows/ci_cd_workflow.yaml) runs Ruff and [tests for request and response models and label selection](lab11/tests/test_app.py) before exporting the model to ONNX, pushing a container image to ECR and deploying with AWS SAM. Both jobs succeeded in [the recorded workflow run](https://github.com/kamilbarann/MLOps/actions/runs/52162338973). The deployment job changes cloud resources.
+
+| Lab | Experiment |
 |---|---|
 | [01 · Model serving](lab01/) | Serving an Iris classifier and a [sentiment model](lab01/homework/) with FastAPI, validating requests and testing both APIs. |
 | [02 · Railway data](lab02/) | [Querying Dutch train services](lab02/homework/homework.ipynb) with PostgreSQL and DuckDB to compare delays, cancellations and station connections. |
@@ -14,6 +16,7 @@ Labs and homework from the MLOps course at AGH University of Krakow.
 | [08 · Model monitoring](lab08/) | [Monitoring a news classifier](lab08/LAB_INSTRUCTION.ipynb) with Evidently, comparing estimated and observed accuracy and detecting drift with delayed labels using ADWIN. |
 | [09 · AWS deployment](lab09/) | [Testing an embedding service](lab09/test_embeddings.py) behind an AWS Application Load Balancer by checking vector dimensions and comparing cosine similarities. |
 | [10 · Infrastructure](lab10/) | Managing S3 buckets with Terraform, configuring cross-region replication and extracting a [reusable bucket module](lab10/multi_region_s3_modules/modules/s3_bucket/). |
+| [11 · Serverless inference](lab11/) | Deploying a [sentiment API](lab11/sentiment_app/app.py) using an [ONNX export](lab11/src/scripts/export_zeroshot_to_onnx.py) and an [AWS SAM template](lab11/sam-template.yaml). |
 
 ## Running the labs
 
